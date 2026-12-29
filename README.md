@@ -1,77 +1,80 @@
-## Hi there 👋 <br> Welcome to my GitHub! 
+<p><a href="https://andrechristikan.me"><img src="./assets/hero.svg" alt="Andre Christi Kan, Lead Engineer, open to work" width="100%" align="top"></a><a href="https://andrechristikan.me"><img src="./assets/website.svg" alt="Visit my website, andrechristikan.me" width="49.9%" align="top"></a><a href="https://linkedin.com/in/andrechristikan"><img src="./assets/linkedin.svg" alt="Connect on LinkedIn, in/andrechristikan" width="49.9%" align="top"></a></p>
 
-[![Github][github-shield]][author-github]
-[![LinkedIn][linkedin-shield]][author-linkedin]
+### About
 
-### aboutMe.js
+I build backends with TypeScript and NestJS, and I specialize in system design. Based in Jakarta, open to remote work worldwide.
 
-```typescript
-const andre = {
-    fullName: "Andre Christi Kan",
-    pronouns: "he" | "him",
-    code: [Typescript, Javascript, Dart],
-    framework: [ NestJs, ExpressJs, Jest, Flutter],
-    askMeAbout: [
-        "ci/cd", "automation", 
-        "test", "nestjs", "nodejs",
-        "relational database", "non relational database",
-        "optimize code", "web security", 
-        "infrastructure", "cloud server", 
-        "backend development", "api",
-        "microservice", "serverless",
-        "etc"
-    ],
-    technologies: {
-        backEnd: {
-            ts: [
-                "nodejs", "expressjs"
-                "nestjs"
-            ],
-            db: [
-                "mongodb", "postgresql", 
-                "mysql"
-            ],
-            test: [
-                "jest", "unit_test", 
-                "integration_test",
-                "e2e_test"
-            ],
-        },
-        devOps: {
-            automation: [
-                "jenkins", "github_action",
-                "docker", "docker_compose",
-                "docker_swarm"
-            ],
-            cloud: [
-                "aws", "alibaba_cloud",
-                "google_cloud"
-            ],
-            server: [
-                "nginx",  "ubuntu", "centos",
-                "amazon linux"
-            ],
-            tools: [
-                "kafka", "certbot",
-                "letsencrypt", "rmq"
-                "redis"
-            ]
-        },
-        mobile: {
-            flutter: [
-                "widget", "mvvm"
-                "theme", "style"
-                "dark_mode", "responsive",
-                "font_scale", "layout"
-            ],
-        }
-    }
-};
-```
+[See my experience on andrechristikan.me](https://andrechristikan.me/about)
 
-[github-shield]: https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white
-[linkedin-shield]: https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white
+### Open source
 
-[author-linkedin]: https://linkedin.com/in/andrechristikan
-[author-email]: mailto:andrechristikan@gmail.com
-[author-github]: https://github.com/andrechristikan
+<p><a href="https://github.com/andrechristikan/ack-nestjs-boilerplate"><img src="./assets/open-source.svg" alt="ack-nestjs-boilerplate, a NestJS starter for teams that would rather not rebuild authentication, permissions and multi-tenancy for every new service" width="100%" align="top"></a></p>
+
+- **Authentication:** JWT with revocable sessions, Google and Apple sign-in, TOTP 2FA
+- **Permissions:** roles, CASL policies, API keys and rate limits
+- **Multi-tenancy:** workspaces, projects, invites and feature flags
+- **Infrastructure:** Prisma on MongoDB, Redis, BullMQ workers, S3 uploads, email and push notifications
+
+[Documentation](https://github.com/andrechristikan/ack-nestjs-boilerplate/tree/main/docs)
+
+### Projects
+
+<table>
+  <tbody>
+    <tr>
+      <td colspan="2" valign="top">
+        <a href="https://andrechristikan.me/work/rekt-game"><img src="./assets/projects/rekt-game.webp" alt="" width="540"></a>
+      </td>
+      <td width="33%" valign="top">
+        <a href="https://andrechristikan.me/work/rekt-game"><b>Rekt Game</b></a>
+        <br>Backend and real-time chat of a competitive decentralized web3 game
+      </td>
+    </tr>
+    <tr>
+      <td width="33%" valign="top">
+        <a href="https://andrechristikan.me/work/korner"><img src="./assets/projects/korner.webp" alt="" width="255"></a>
+        <br><a href="https://andrechristikan.me/work/korner"><b>Korner</b></a>
+        <br><sub>App for paid live legal consultations</sub>
+      </td>
+      <td width="33%" valign="top">
+        <a href="https://andrechristikan.me/work/kadence-tools"><img src="./assets/projects/kadence-tools.webp" alt="" width="255"></a>
+        <br><a href="https://andrechristikan.me/work/kadence-tools"><b>Kadence Tools</b></a>
+        <br><sub>In-house survey, field-operation and expense platform for a market-research company</sub>
+      </td>
+      <td width="33%" valign="top">
+        <a href="https://andrechristikan.me/work/map-loyalty-system"><img src="./assets/projects/map-loyalty-system.webp" alt="" width="255"></a>
+        <br><a href="https://andrechristikan.me/work/map-loyalty-system"><b>MAP Loyalty System</b></a>
+        <br><sub>Multi-tenant loyalty system for iOS, Android and web</sub>
+      </td>
+    </tr>
+    <tr>
+      <td width="33%" valign="top">
+        <a href="https://andrechristikan.me/work/field-operation-platform"><img src="./assets/projects/field-operation-platform.webp" alt="" width="255"></a>
+        <br><a href="https://andrechristikan.me/work/field-operation-platform"><b>Field Operation Platform</b></a>
+        <br><sub>Market-research platform for field visits</sub>
+      </td>
+      <td width="33%" valign="top">
+        <a href="https://andrechristikan.me/work/gradana"><img src="./assets/projects/gradana.webp" alt="" width="255"></a>
+        <br><a href="https://andrechristikan.me/work/gradana"><b>Gradana</b></a>
+        <br><sub>P2P lending platform for property</sub>
+      </td>
+      <td width="33%" valign="top">
+        <a href="https://andrechristikan.me/work/vehicle-rental-system"><img src="./assets/projects/vehicle-rental-system.webp" alt="" width="255"></a>
+        <br><a href="https://andrechristikan.me/work/vehicle-rental-system"><b>Vehicle Rental System</b></a>
+        <br><sub>Web platform for vehicle rental</sub>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+### GitHub
+
+<p><img src="./assets/stats/overview.svg" alt="GitHub stats: overall grade, commits, pushes, pull requests, issues, forks and contributions" width="100%" align="top"><img src="./assets/stats/languages.svg" alt="Most used languages, led by TypeScript" width="49.9%" align="top"><img src="./assets/stats/stars.svg" alt="Total stars across all my repositories" width="49.9%" align="top"><img src="./assets/stats/activity.svg" alt="Contributions per week over the last 12 months" width="100%" align="top"></p>
+
+### Stack
+
+<p><img src="./assets/stack.svg" alt="TypeScript, Node.js, NestJS, Prisma, MongoDB, PostgreSQL, MySQL, Redis, Kafka, RabbitMQ, Docker, AWS, Google Cloud, Nginx, GitHub Actions, Flutter" width="100%" align="top"></p>
+
+### Contact
+
+Feel free to ask me anything: [andrechristikan@gmail.com](mailto:andrechristikan@gmail.com)
