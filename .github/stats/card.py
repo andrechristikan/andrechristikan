@@ -3,18 +3,17 @@ from pathlib import Path
 
 import uharfbuzz as hb
 
-CARD = "#1f2329"
-CREAM = "#dcdad3"
-INK = "#121417"
-PAPER = "#f4f3ef"
-MUTED = "#b1b4b8"
 GREEN = "#5fd35a"
+THEMES = {
+    "light": {"ink": "#1c1c1c", "muted": "#59636e", "line": "#d1d9e0"},
+    "dark": {"ink": "#f4f3ef", "muted": "#9198a1", "line": "#3d444d"},
+}
 
 _face = hb.Face(hb.Blob.from_file_path(str(Path(__file__).with_name("Geist-Medium.ttf"))))
 _font = hb.Font(_face)
 
 
-def text(x, y, size, value, fill, tracking=0.0, anchor="start"):
+def text(x, y, size, value, fill, tracking=0.0):
     """Return a <path> with `value` set on the baseline at (x, y). Tracking is in em."""
     buffer = hb.Buffer()
     buffer.add_str(value)
@@ -22,10 +21,6 @@ def text(x, y, size, value, fill, tracking=0.0, anchor="start"):
     hb.shape(_font, buffer)
     scale = size / _face.upem
     advances = [p.x_advance * scale + tracking * size for p in buffer.glyph_positions]
-    if anchor == "end":
-        x -= sum(advances)
-    elif anchor == "middle":
-        x -= sum(advances) / 2
 
     out = []
     pen = hb.DrawFuncs()
@@ -45,12 +40,11 @@ def text(x, y, size, value, fill, tracking=0.0, anchor="start"):
     return f'<path fill="{fill}" d="{"".join(out)}"/>'
 
 
-def card(width, height, title, body, ground=CARD, style=""):
+def image(width, height, title, body, style=""):
     style = f"\n  <style>{style}</style>" if style else ""
     body = "\n  ".join(body)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title">
   <title id="title">{title}</title>{style}
-  <rect x="5" y="5" width="{width - 10}" height="{height - 10}" rx="18" fill="{ground}"/>
   {body}
 </svg>
 """
